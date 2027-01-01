@@ -34,7 +34,7 @@ GitHub = "https://github.com/breezy-team/merge3"
 
 [project.optional-dependencies]
 "dev" = [
-    "ruff==0.14.10",
+    "ruff==0.17.8",
     "mypy>=1.0.0"
 ]
 
